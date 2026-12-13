@@ -73,3 +73,15 @@ Normal caveman resumes immediately after the critical part.
 ## File
 
 `SKILL.md` — loaded by Claude at runtime to apply caveman rules.
+
+---
+
+## About this fork
+
+This repository is a fork of [amanattar/caveman-claude-skill](https://github.com/amanattar/caveman-claude-skill).
+
+The [skill definition](SKILL.md) is the single runtime file. When reviewing a change, try the same prompt at each intensity level and check that the clarity exceptions still preserve important details.
+
+## Author of the fork notes
+
+Aditya Basavaraj
